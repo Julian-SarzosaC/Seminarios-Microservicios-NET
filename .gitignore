@@ -1,0 +1,18 @@
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+.env
+
+# Configuraciones locales de los microservicios
+**/appsettings.json
+**/appsettings.Development.json
+**/appsettings.Production.json
+
+# Copias comprimidas del proyecto
+*.zip
+
+# Consultas SQL locales de configuración y diagnóstico
+SQLQuery1.sql
+SQLQuery2.sql

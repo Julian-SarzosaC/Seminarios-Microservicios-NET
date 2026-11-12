@@ -1,0 +1,119 @@
+{
+  "info": {
+    "_postman_id": "6b27a8aa-9266-4a8b-b227-5f80b2a1b4d4",
+    "name": "Master en desarrollo de app y sevicios web App",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "12584446"
+  },
+  "item": [
+    {
+      "name": "01 Creación de Libro en Catalogo",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"El jardín de las historias\",\r\n  \"description\": \"Novela de edición independiente\",\r\n  \"price\": 24.9,\r\n  \"catalogBrandId\": 1,\r\n  \"catalogTypeId\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:64491/api/catalog",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "64491",
+          "path": [
+            "api",
+            "catalog"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "02 Agregar libro al carrito.",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"buyerId\": \"oscar-demo\",\r\n  \"productId\": 2,\r\n  \"productName\": \"El jardín de las historias\",\r\n  \"unitPrice\": 24.9,\r\n  \"quantity\": 1\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:64492/api/shoppingcart",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "64492",
+          "path": [
+            "api",
+            "shoppingcart"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "03 Actualizar el precio del libro",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "\r\n{\r\n  \"name\": \"El jardín de las historias\",\r\n  \"description\": \"Novela de edición independiente\",\r\n  \"price\": 19.95,\r\n  \"catalogBrandId\": 1,\r\n  \"catalogTypeId\": 1\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:64491/api/catalog/2",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "64491",
+          "path": [
+            "api",
+            "catalog",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "04 Verificar actualización del carrito",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:64492/api/shoppingcart/oscar-demo",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "64492",
+          "path": [
+            "api",
+            "shoppingcart",
+            "oscar-demo"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
